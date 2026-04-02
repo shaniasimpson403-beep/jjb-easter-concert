@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JJB Easter Praise & Hope Concert</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #fff8dc, #ffffff);
+      color: #2b1b0f;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(to right, #6b4f00, #d4af37, #4b3500);
+      color: white;
+      text-align: center;
+      padding: 35px 15px;
+      border-bottom: 5px solid #3d2600;
+    }
+
+    header h1 {
+      font-family: Georgia, serif;
+      font-size: 44px;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    header h2 {
+      font-family: "Trebuchet MS", sans-serif;
+      font-size: 22px;
+      font-style: italic;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      max-width: 900px;
+      margin: auto;
+      font-size: 17px;
+    }
+
+    nav {
+      background-color: #2f1d00;
+      text-align: center;
+      padding: 14px 10px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 6px 10px;
+      padding: 10px 14px;
+      display: inline-block;
+      font-weight: bold;
+      border-radius: 25px;
+      font-family: Verdana, sans-serif;
+    }
+
+    nav a:hover {
+      background-color: #d4af37;
+      color: #2f1d00;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("front-page-concert.jpg");
+      background-size: cover;
+      background-position: center;
+      min-height: 500px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    .hero-text {
+      max-width: 850px;
+    }
+
+    .hero-text h2 {
+      font-family: Georgia, serif;
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #d4af37;
+      color: #2f1d00;
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 25px;
+      font-weight: bold;
+      margin: 8px;
+      font-family: Verdana, sans-serif;
+    }
+
+    .btn:hover {
+      background-color: white;
+    }
+
+    section {
+      width: 90%;
+      max-width: 1150px;
+      margin: 35px auto;
+      background-color: white;
+      padding: 30px;
+      border-radius: 18px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      border: 2px solid #f2df9b;
+    }
+
+    section h2 {
+      text-align: center;
+      color: #7a5c00;
+      font-family: Georgia, serif;
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    section h3 {
+      color: #5b3a00;
+      font-family: "Trebuchet MS", sans-serif;
+      margin-bottom: 10px;
+    }
+
+    .highlight {
+      color: #8a0f24;
+      font-weight: bold;
+    }
+
+    .members {
+      background-color: #fff3c8;
+      border-left: 6px solid #d4af37;
+      padding: 15px;
+      margin-top: 20px;
+      border-radius: 10px;
+    }
+
+    .two-column {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background-color: #fff9ea;
+      border: 1px solid #d4af37;
+      padding: 20px;
+      border-radius: 12px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .image-card {
+      background-color: #fff9ea;
+      border: 1px solid #d4af37;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    }
+
+    .image-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .image-card .content {
+      padding: 15px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    th, td {
+      border: 1px solid #8f6b00;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #d4af37;
+      color: #2b1b0f;
+      font-family: Verdana, sans-serif;
+    }
+
+    tr:nth-child(even) {
+      background-color: #fff8dc;
+    }
+
+    form {
+      margin-top: 25px;
+      background-color: #fffaf0;
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid #d4af37;
+    }
+
+    label {
+      display: block;
+      margin-top: 14px;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #5b3a00;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 11px;
+      border: 1px solid #999;
+      border-radius: 8px;
+      font-size: 15px;
+    }
+
+    input[type="submit"], input[type="reset"] {
+      width: auto;
+      background-color: #7a5c00;
+      color: white;
+      border: none;
+      padding: 12px 22px;
+      margin-top: 18px;
+      margin-right: 10px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    input[type="submit"]:hover, input[type="reset"]:hover {
+      background-color: #d4af37;
+      color: #2f1d00;
+    }
+
+    .nav-bottom {
+      text-align: center;
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #d9c27d;
+    }
+
+    .nav-bottom a {
+      text-decoration: none;
+      color: #7a5c00;
+      font-weight: bold;
+      margin: 0 12px;
+    }
+
+    .nav-bottom a:hover {
+      color: #8a0f24;
+    }
+
+    .top-button {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #7a5c00;
+      color: white;
+      text-decoration: none;
+      padding: 12px 16px;
+      border-radius: 50px;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+      z-index: 999;
+    }
+
+    .top-button:hover {
+      background-color: #d4af37;
+      color: #2f1d00;
+    }
+
+    footer {
+      background-color: #2f1d00;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+      margin-top: 30px;
+    }
+
+    footer p {
+      margin: 6px 0;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 30px;
+      }
+
+      .hero-text h2 {
+        font-size: 28px;
+      }
+
+      nav a {
+        display: block;
+        margin: 8px auto;
+        width: fit-content;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header id="top">
+    <h1>JJB Easter Praise &amp; Hope Concert</h1>
+    <h2>Hosted by Gospel Spring Testament Church</h2>
+    <p>
+      An uplifting Easter Gospel Benefit Concert created to inspire the community, celebrate faith,
+      and raise funds to repair the church building following the effects of <span class="highlight">Hurricane Melissa</span>.
+    </p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#artistes">Artistes</a>
+    <a href="#tickets">Tickets</a>
+    <a href="#menu">Food Menu</a>
+    <a href="#support">Support</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="hero" id="home">
+    <div class="hero-text">
+      <h2>A Night of Worship, Music, Hope and Restoration</h2>
+      <p>
+        Join us at <strong>Hopeview Park, New Harbor, Kingston</strong> for an unforgettable Easter Concert filled with praise,
+        worship, inspiring performances, delicious food, and a powerful cause.
+      </p>
+      <a href="#tickets" class="btn">Purchase Tickets</a>
+      <a href="#about" class="btn">Learn More</a>
+    </div>
+  </div>
+
+  <section>
+    <h2>Welcome</h2>
+    <p>
+      Welcome to the official website for the <strong>JJB Easter Praise &amp; Hope Concert</strong>, a special fundraising event hosted by
+      <strong>Gospel Spring Testament Church</strong>. This concert promises an atmosphere filled with praise, worship, fellowship, and encouragement.
+      Every ticket purchased helps support the rebuilding and repair of the church building after the damage caused by Hurricane Melissa.
+    </p>
+    <p style="margin-top: 15px;">
+      This event is more than a concert. It is a movement of faith, unity, and love. Come and enjoy outstanding gospel music,
+      warm Christian fellowship, tasty refreshments, and the joy of supporting a cause that will bless the church and wider community.
+    </p>
+
+    <div class="gallery-grid">
+      <div class="image-card">
+        <img src="concert.jpg" alt="Concert audience praising">
+        <div class="content">
+          <h3>Spirit-Filled Worship</h3>
+          <p>Experience an atmosphere of praise, unity, and celebration with the wider community.</p>
+        </div>
+      </div>
+
+      <div class="image-card">
+        <img src="church.jpg" alt="Church building">
+        <div class="content">
+          <h3>A Cause with Purpose</h3>
+          <p>All proceeds from the concert will go toward the repair and restoration of the church building.</p>
+        </div>
+      </div>
+
+      <div class="image-card">
+        <img src="powerful.jpg" alt="Gospel concert stage">
+        <div class="content">
+          <h3>Powerful Performances</h3>
+          <p>Enjoy a memorable Easter experience featuring renowned gospel artistes and special guests.</p>
+        </div>
+      </div>
+    </div>
+
+  <div class="members">
+  <h3>Project Information</h3>
+
+  <p><strong>Course:</strong> Computing Essentials</p>
+  <p><strong>Lecturer:</strong> Dr. N. Brown</p>
+  <p><strong>Class:</strong> Independent Study - University of Technology, Jamaica</p>
+
+  <br>
+
+  <h3>Website Group Members</h3>
+  <p><strong>Britania Simpson</strong> - 1804733</p>
+  <p><strong>John Blackwood</strong> - 1205267</p>
+  <p><strong>Third Group Member</strong> - To be added</p>
+</div>
+
+    <div class="nav-bottom">
+      <a href="#top">Go Back to Top of Page</a>
+      <a href="#about">Go to Next Section</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About the Concert</h2>
+    <p>
+      The JJB Easter Praise &amp; Hope Concert was created to bring people together through music, worship, and charitable giving.
+      Hosted by Gospel Spring Testament Church, this concert highlights the power of faith during challenging times.
+      Following the destruction brought by Hurricane Melissa, the church building requires urgent repairs.
+      Through this event, we aim to raise funds, strengthen community spirit, and provide a memorable Easter experience for all attendees.
+    </p>
+
+    <div class="two-column">
+      <div class="card">
+        <h3>Event Details</h3>
+        <p><strong>Event:</strong> JJB Easter Praise &amp; Hope Concert</p>
+        <p><strong>Venue:</strong> Hopeview Park, New Harbor, Kingston</p>
+        <p><strong>Host:</strong> Gospel Spring Testament Church</p>
+        <p><strong>Purpose:</strong> Fundraising for Church Repairs</p>
+        <p><strong>Audience:</strong> Families, Youth, Adults, and Gospel Lovers</p>
+      </div>
+
+      <div class="card">
+        <h3>Why You Should Attend</h3>
+        <p>Enjoy uplifting gospel performances.</p>
+        <p>Support the church restoration fund.</p>
+        <p>Experience a wholesome Easter celebration.</p>
+        <p>Purchase affordable tickets with great seating options.</p>
+        <p>Be part of an event filled with praise and purpose.</p>
+      </div>
+    </div>
+
+    <div class="nav-bottom">
+      <a href="#top">Go Back to Top of Page</a>
+      <a href="#artistes">Go to Next Section</a>
+    </div>
+  </section>
+
+  <section id="artistes">
+    <h2>Featured Gospel Artistes</h2>
+    <p>
+      Prepare to be inspired by a strong lineup of gifted gospel ministers and beloved artistes. Their music will bring encouragement,
+      joy, healing, and powerful praise throughout the evening.
+    </p>
+
+    <div class="gallery-grid">
+      <div class="image-card">
+        <img src="petra-kaye.jpg" alt="Petra Kaye">
+        <div class="content">
+          <h3>Petra Kaye</h3>
+          <p>A powerful gospel voice known for passionate ministry, inspirational lyrics, and uplifting performances that touch hearts.</p>
+        </div>
+      </div>
+
+      <div class="image-card">
+        <img src="chev.jpg" alt="Chevelle Franklyn">
+        <div class="content">
+          <h3>Chevelle Franklyn</h3>
+          <p>A celebrated Jamaican gospel artiste whose music combines testimony, worship, and encouragement for audiences of all ages.</p>
+        </div>
+      </div>
+
+      <div class="image-card">
+        <img src="kevin.jpg" alt="Kevin Downswell">
+        <div class="content">
+          <h3>Kevin Downswell</h3>
+          <p>One of Jamaica’s most beloved gospel ministers, known for heartfelt worship songs and spirit-filled stage ministry.</p>
+        </div>
+      </div>
+
+      <div class="image-card">
+        <img src="jj.jpg" alt="Jevaughn">
+        <div class="content">
+          <h3>Jevaughn</h3>
+          <p>A modern gospel artiste bringing a refreshing sound of hope, faith, and praise to audiences across Jamaica.</p>
+        </div>
+      </div>
+
+      <div class="image-card">
+        <img src="positive.jpg" alt="Positive">
+        <div class="content">
+          <h3>Positive</h3>
+          <p>Known for energetic and inspiring performances, bringing a lively message of faith and joy through gospel music.</p>
+        </div>
+      </div>
+
+      <div class="image-card">
+        <img src="choir.jpg" alt="Church choir">
+        <div class="content">
+          <h3>Choirs &amp; Guest Ministers</h3>
+          <p>Special guest worship leaders, church choirs, and spoken word ministers will also add depth and blessing to the concert.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-bottom">
+      <a href="#top">Go Back to Top of Page</a>
+      <a href="#tickets">Go to Next Section</a>
+    </div>
+  </section>
+
+  <section id="tickets">
+    <h2>Tickets &amp; Booking</h2>
+    <p>
+      Choose the ticket package that best suits your needs and reserve your space for this powerful Easter concert.
+      All ticket holders are guaranteed entry and seating based on the package selected.
+    </p>
+
+    <table>
+      <tr>
+        <th>Ticket Type</th>
+        <th>Cost</th>
+        <th>Benefits</th>
+      </tr>
+      <tr>
+        <td>Gold</td>
+        <td>$1500</td>
+        <td>Front seating, juice upon entry, premium concert experience</td>
+      </tr>
+      <tr>
+        <td>Silver</td>
+        <td>$1000</td>
+        <td>Middle seating, guaranteed seat, comfortable stage view</td>
+      </tr>
+      <tr>
+        <td>Bronze</td>
+        <td>$700</td>
+        <td>Back seating, no parking, guaranteed seat</td>
+      </tr>
+    </table>
+
+    <form>
+      <h3>Reserve Your Ticket</h3>
+
+      <label for="fullname">Full Name</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+      <label for="tickettype">Select Ticket Type</label>
+      <select id="tickettype" name="tickettype" required>
+        <option value="">--Choose a Ticket Type--</option>
+        <option>Gold - $1500</option>
+        <option>Silver - $1000</option>
+        <option>Bronze - $700</option>
+      </select>
+
+      <label for="quantity">Number of Tickets</label>
+      <select id="quantity" name="quantity" required>
+        <option value="">--Choose Quantity--</option>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+        <option>5</option>
+      </select>
+
+      <label for="requests">Special Requests</label>
+      <textarea id="requests" name="requests" rows="4" placeholder="Enter any special requests here"></textarea>
+
+      <input type="submit" value="Submit Booking">
+      <input type="reset" value="Clear Form">
+    </form>
+
+    <div class="nav-bottom">
+      <a href="#top">Go Back to Top of Page</a>
+      <a href="#menu">Go to Next Section</a>
+    </div>
+  </section>
+
+  <section id="menu">
+    <h2>Food Menu</h2>
+    <p>
+      Enjoy delicious food and refreshments while you praise and worship. Our food area will offer a variety of items for sale
+      to make your concert experience even better.
+    </p>
+
+    <div class="gallery-grid">
+      <div class="image-card">
+        <img src="jerk.jpg" alt="Jerk chicken meal">
+        <div class="content">
+          <h3>Jerk Chicken Meal</h3>
+          <p><strong>Price:</strong> $1200</p>
+          <p>Well-seasoned jerk chicken served as a satisfying concert meal.</p>
+        </div>
+      </div>
+
+      <div class="image-card">
+        <img src="no.jpg" alt="Fried chicken with festival">
+        <div class="content">
+          <h3>Barb-Q Chicken with Festival</h3>
+          <p><strong>Price:</strong> $1000</p>
+          <p>A tasty Jamaican favourite, perfect for a filling meal.</p>
+        </div>
+      </div>
+
+      <div class="image-card">
+        <img src="beef.jpg" alt="Beef patty">
+        <div class="content">
+          <h3>Beef Patty</h3>
+          <p><strong>Price:</strong> $350</p>
+          <p>A quick and delicious snack for guests on the go.</p>
+        </div>
+      </div>
+
+      <div class="image-card">
+        <img src="chicken.jpg" alt="Chicken soup">
+        <div class="content">
+          <h3>Chicken Soup</h3>
+          <p><strong>Price:</strong> $500</p>
+          <p>Warm, hearty, and comforting while you are worshipping with us..</p>
+        </div>
+      </div>
+
+      <div class="image-card">
+        <img src="cheese.jpg" alt="Easter bun and cheese">
+        <div class="content">
+          <h3>Easter Bun &amp; Cheese</h3>
+          <p><strong>Price:</strong> $400</p>
+          <p>A classic Easter treat everyone will enjoy.</p>
+        </div>
+      </div>
+
+      <div class="image-card">
+        <img src="juice.jpg" alt="Fruit juice">
+        <div class="content">
+          <h3>Fruit Juice</h3>
+          <p><strong>Price:</strong> $300</p>
+          <p>A refreshing drink to enjoy during the concert.</p>
+        </div>
+      </div>
+
+      <div class="image-card">
+        <img src="s.jpg" alt="Soda">
+        <div class="content">
+          <h3>Soda</h3>
+          <p><strong>Price:</strong> $250</p>
+          <p>Chilled and refreshing for guests throughout the evening.</p>
+        </div>
+      </div>
+
+      <div class="image-card">
+        <img src="water.jpg" alt="Bottle of water">
+        <div class="content">
+          <h3>Water</h3>
+          <p><strong>Price:</strong> $150</p>
+          <p>Simple, cool, and necessary to keep refreshed.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-bottom">
+      <a href="#top">Go Back to Top of Page</a>
+      <a href="#support">Go to Next Section</a>
+    </div>
+  </section>
+
+  <section id="support">
+    <h2>Support the Restoration Fund</h2>
+    <p>
+      Even if you are unable to attend the concert, you can still support the mission of restoring Gospel Spring Testament Church.
+      Every contribution helps bring us one step closer to rebuilding our worship space and continuing ministry in the community.
+    </p>
+
+    <div class="two-column">
+      <div class="card">
+        <h3>Ways to Support</h3>
+        <p>Purchase a concert ticket.</p>
+        <p>Buy food and refreshments at the event.</p>
+        <p>Invite friends and family to attend.</p>
+        <p>Share the event with your community.</p>
+        <p>Make a donation to the church fund.</p>
+      </div>
+
+      <div class="card">
+        <h3>Our Vision</h3>
+        <p>
+          We believe this concert will not only provide entertainment, but also strengthen faith,
+          encourage fellowship, and help restore a place of worship that serves many lives.
+          Together, we can rebuild with hope.
+        </p>
+      </div>
+    </div>
+
+    <div class="nav-bottom">
+      <a href="#top">Go Back to Top of Page</a>
+      <a href="#contact">Go to Next Section</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact &amp; Location</h2>
+    <p>
+      For more information about the concert, ticket reservations, donations, or directions,
+      please contact Gospel Spring Testament Church.
+    </p>
+
+    <div class="two-column">
+      <div class="card">
+        <h3>Contact Information</h3>
+        <p><strong>Church Name:</strong> Gospel Spring Testament Church</p>
+        <p><strong>Venue:</strong> Hopeview Park, New Harbor, Kingston</p>
+        <p><strong>Telephone:</strong> (876) 555-2026</p>
+        <p><strong>Email:</strong> gospel.spring@testament.org</p>
+      </div>
+
+      <div class="card">
+        <h3>Concert Reminder</h3>
+        <p>
+          Arrive early to enjoy the full programme, secure your seating, purchase refreshments,
+          and prepare for a truly uplifting Easter concert experience.
+        </p>
+      </div>
+    </div>
+
+    <div class="nav-bottom">
+      <a href="#top">Go Back to Top of Page</a>
+      <a href="#home">Go to Home Section</a>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>JJB Easter Praise &amp; Hope Concert</strong></p>
+    <p>Hosted by Gospel Spring Testament Church</p>
+    <p>All proceeds go toward repairing the church building post-Hurricane Melissa.</p>
+    <p>&copy; 2026 JJB Easter Praise &amp; Hope Concert. All Rights Reserved.</p>
+  </footer>
+
+  <a href="#top" class="top-button">Top ↑</a>
+
+</body>
+</html>
